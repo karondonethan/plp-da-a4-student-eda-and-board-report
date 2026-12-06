@@ -3,8 +3,8 @@
 **Looker Studio link (public):** https://datastudio.google.com/reporting/e40844f3-f298-4daf-a9f5-dc669f010e3a
 
 ## Screenshots
-![Scorecards and trend](figures/dashboard_1.png)
-![Breakdowns and filters](figures/dashboard_2.png)
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/025fb64d-de15-4f67-9060-8482dadf6aee" />
+
 
 ## What the dashboard shows
 - **Scorecards:** total revenue, number of orders, average order value
