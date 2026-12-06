@@ -1,6 +1,6 @@
 # Duka Electronics Dashboard
 
-**Looker Studio link (public):** PASTE YOUR PUBLIC LINK HERE
+**Looker Studio link (public):** https://datastudio.google.com/reporting/e40844f3-f298-4daf-a9f5-dc669f010e3a
 
 ## Screenshots
 ![Scorecards and trend](figures/dashboard_1.png)
